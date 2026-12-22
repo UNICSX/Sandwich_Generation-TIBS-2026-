@@ -19,6 +19,16 @@ If the app has been idle, click **"Yes, get this app back up!"** and wait about 
 
 Enter a monthly financial profile in the sidebar. The risk profile, allocation and stock picks update instantly.
 
+## Screenshots
+
+**Market regime, investor risk profile, stock picks and portfolio allocation**
+
+![WealthBridge dashboard overview](docs/screenshots/dashboard_overview.png)
+
+**NIFTY 50 market performance over the last year**
+
+![NIFTY 50 market performance chart](docs/screenshots/dashboard_charts.png)
+
 ## How it works
 
 ```
