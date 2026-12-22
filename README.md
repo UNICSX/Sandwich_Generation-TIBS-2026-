@@ -1,5 +1,7 @@
 # WealthBridge: AI Portfolio Advisor for the Sandwich Generation
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://wealthbridge-tibs2026.streamlit.app/)
+
 Research code for the TIBS 2026 paper.
 
 The "sandwich generation" supports both ageing parents and children, so their savings, debts and dependents shape how much investment risk they can take. WealthBridge combines two models:
@@ -11,7 +13,9 @@ A fusion engine combines both into a personalised asset allocation and a shortli
 
 ## Live demo
 
-**Try it in your browser, no installation needed:** _link coming soon_
+**Try it in your browser, no installation needed: https://wealthbridge-tibs2026.streamlit.app/**
+
+If the app has been idle, click **"Yes, get this app back up!"** and wait about a minute for it to start.
 
 Enter a monthly financial profile in the sidebar. The risk profile, allocation and stock picks update instantly.
 
