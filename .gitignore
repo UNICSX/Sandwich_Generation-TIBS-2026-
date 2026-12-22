@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Large intermediate training arrays (regenerate with feature_engineering/prepare_lstm_data.py)
+data/processed/X_lstm.npy
+data/processed/y_lstm.npy
+data/processed/user_clean.csv
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
